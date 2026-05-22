@@ -1,0 +1,6 @@
+names:
+  0: damage
+path: c:\Users\m477a\Desktop\Data Pak Andik\Model1\dataset_yolo
+test: images/test
+train: images/train
+val: images/valid
